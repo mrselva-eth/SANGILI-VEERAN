@@ -5,3 +5,6 @@ Veeran thanathu kadhaiyai arambhitthan ,Oru azhagana chinna village-la Sangili V
 Daily morning ezhundhadhum mirror munnadi ninnu,"Indha oorla enna vida mass-ah yaaru irukka? Naan dhaan indha ooroda singam!" nu sollittu oru style-ah veliya kelambuvaan.
 
 Aana unmaiyila avanoda situation vera!
+Aana avan veliya pona udane theru naai kooda avanai paathu kuraikkaama, "Ivan kitta namakku enna vambu?" nu vera pakkam odidum! 
+
+Oru naal hero build-up kuduthu tea kadaikku pona, tea master kooda "Thambi, first pona tea-ku kaasu kudu, appuram singam maadhiri garjichikko!" nu counter kuduthaar! 
