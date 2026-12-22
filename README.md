@@ -11,3 +11,5 @@ athuku sangili veeran avanoda sangili ehh kaila eduthu tea master kaluthala potu
 aana andha tea master oru underworld mafia oda leader-nu avanuku therla, 100 peru sangili-ah suthu potanga, ellarum kaila kathiyoda irukanga aana namma sangili kaila sangiliyoda single avangala face pandradhukku nikkiran, sangiliyoda kovathuku vaanam karukkudhu, idi idikkidhu, malai peyudhu...
 
 sangili antha 100 peruoda sandaki pona apram sanda potitu irukumpothu thedirunu vanathula oru golden helicopter onu vanthuchi athula oruthar veliya vanthaur avarthan namba "SHERU BHAI" .. tadaban tadaban ke Sheru Bhaii vanthuuu mass ahh erangunthu antha edam polanthathuu.. antha nooru peru munnadi kai neetti sodakku potuuu..   
+
+yaru da sangili ah thottathu, yara irunthalum thairiyam iruntha en munnadi vaa da pakalam... evlo per vanthalum ennoda gaurds avanga elumbu ella enna mudiyatha mathiri seinjuduvanga.. nu bayangaramana kovathoda SERU BHAI solli mudikum pothu --- Apo tha Mafia Leader enrty kudukuraru.... antha mafia oda peruu..
