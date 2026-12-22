@@ -16,3 +16,7 @@ yaru da sangili ah thottathu, yara irunthalum thairiyam iruntha en munnadi vaa d
 
 
 Appo Sheru Bhai kovathoda, "Chidhambaram yaaru nu kandupidikkirathukulla, namma Sangili-ah kaapathanum!" nu solla, adhe nerathula pinnadi irundhu oru voice vandhuchu... "Sangili-ah thoda yaarukkum permission thevai illa... avan en target!"
+
+ippo sheru bhai snagili ah kaapatha dhan vandharu andha mafia leader oru periya gangster avaru sheru bhai aprm sangili ah kola panradhuku nariya pera kuptaru. Nariya pera paatha udane sangili aprm sheru bhai ku enna panradhu mu therila ippo ivangaluku oru help thevai padudhu ivanga enna panradhu nu theriama mulichitu irundhanga appo andha edathula oru portal open aagudhu andha portal la irundhu oru sila peru varanga yaaru nu paatha adhu namma sheru bhai oda friend doctor doom vararu aprm avaru kuda thanos and thanos gang varanga ivanga ellam sangili aprm sheru bhai ku help panna varanga doom sheru bhai oda romba close friend sheru bhai danger la irukkuradha paathu avaru help panna vandhutaru ippo avanga vandha udane ellarum sandai poduranga andha sandai romba periya sandaya irukku indha maari oru sandaya yaarume paathadhu illa.....
+ 
+ continued by part 2.........
